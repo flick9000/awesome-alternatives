@@ -6,9 +6,10 @@ A curated list of free and open-source alternatives to common proprietary softwa
 - [Instead of Chrome, Edge, Safari, Opera](#instead-of-chrome-edge-safari-opera) <br/>
 - [Instead of Microsoft Suite](#instead-of-microsoft-suite) <br/>
 - [Instead of Adobe Suite](#instead-of-adobe-suite) <br/>
+- [Instead of Adobe Acrobat Pro](#instead-of-adobe-acrobat-pro) <br/>
 - [Instead of Google Suite](#instead-of-google-suite) <br/>
 - [Instead of Teams, Discord, Slack](#instead-of-teams-discord-slack) <br/>
-- [Instead of using Evergreen, OneNote, Notion](#instead-of-using-evergreen-onenote-notion) <br>
+- [Instead of Evernote, OneNote, Notion](#instead-of-evernote-onenote-notion) <br/>
 - [Instead of 1Password, LastPass](#instead-of-1password-lastpass) <br/>
 - [Instead of NordVPN, Surfshark](#instead-of-nordvpn-surfshark) <br/>
 - [Instead of Plex, Netflix](#instead-of-plex-netflix) <br/>
@@ -36,7 +37,7 @@ A curated list of free and open-source alternatives to common proprietary softwa
 
   <img width="800px" src="https://www.html.it/app/uploads/2022/04/brave-browser-welcome-page.png">
 
-- ### [Firefox Browser](https://www.mozilla.org/it/firefox/new/)
+- ### [Firefox Browser](https://www.mozilla.org/firefox/new/)
   > Mozilla Firefox, is a free and open-source web browser developed by the Mozilla Foundation.
 
   <img width="800px" src="https://www.mozilla.org/media/img/firefox/new/desktop/meta-img-global.fb0291b70586.png">
@@ -56,11 +57,6 @@ A curated list of free and open-source alternatives to common proprietary softwa
 
   <img width="800px" src="https://ubunlog.com/wp-content/uploads/2022/06/librewolf.jpg">
 
-- ### [Arc Browser](https://arc.net/)
-  > Arc is a freeware web browser developed by The Browser Company, a startup company founded by Josh Miller and Hursh Agrawal.
-
-  <img width="800px" src="https://www.ilsoftware.it/app/uploads/2023/07/Arc-Browser-The-Browser-Company.png">
-
 - ### [Zen Browser](https://zen-browser.app/)
   > Zen is a privacy-focused browser that blocks trackers, ads, and other unwanted content while offering the best browsing experience!
 
@@ -73,43 +69,43 @@ A curated list of free and open-source alternatives to common proprietary softwa
 
 
 ## Instead of Microsoft Suite
-- ### Word > [LibreOffice Writer](libreoffice.org)
+- ### Word > [LibreOffice Writer](https://www.libreoffice.org/)
   > LibreOffice Writer is the free and open-source word processor and desktop publishing component of the LibreOffice software package
 
   <img width="800px" src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Libre_Office_7.2_%28writer%29.png">
 
-- ### Excel > [LibreOffice Calc](libreoffice.org)
+- ### Excel > [LibreOffice Calc](https://www.libreoffice.org/)
   > LibreOffice Calc is the spreadsheet component of the LibreOffice software package.
 
   <img width="800px" src="https://upload.wikimedia.org/wikipedia/commons/8/87/LibreOffice_Calc_6.4.png">
 
-- ### Powerpoint > [LibreOffice Impress](libreoffice.org)
+- ### PowerPoint > [LibreOffice Impress](https://www.libreoffice.org/)
   > A presentation program resembling Microsoft PowerPoint. Impress has support for multiple file formats including PPTX, ODP, and SXI.
 
   <img width="800px" src="https://upload.wikimedia.org/wikipedia/commons/3/35/LibreOffice_Impress_7.1.2_%28released_in_2021-04%2C_running_on_Linux_and_GNOME_with_the_default_icon_set%29.png">
 
 
 ## Instead of Adobe Suite
-- ### Photoshop > [GIMP](https://www.gimp.org/)
+- ### Photoshop > [GIMP](https://www.gimp.org/)/[Krita](https://krita.org/)
   > GNU Image Manipulation Program, commonly known as GIMP, is a free and open-source raster graphics editor used for image manipulation and image editing,
 
   <img width="800px" src="https://upload.wikimedia.org/wikipedia/commons/1/1d/GIMP_2.10.jpg">
-
-- ### Illustrator > [Inkscape](https://inkscape.org/it/)/[Krita](https://krita.org/it/)
-  > Inkscape is a free and open-source vector graphics editor for GNU/Linux, Windows and macOS.
-
-  <img width="800px" src="https://upload.wikimedia.org/wikipedia/commons/4/47/Inkscape_1.3_screenshot.png">
 
   > Krita is a free and open-source raster graphics editor designed primarily for digital art and 2D animation. 
 
   <img width="800px" src="https://krita.org/images/pages/application-screenshot.webp">
 
+- ### Illustrator > [Inkscape](https://inkscape.org/)
+  > Inkscape is a free and open-source vector graphics editor for GNU/Linux, Windows and macOS.
+
+  <img width="800px" src="https://upload.wikimedia.org/wikipedia/commons/4/47/Inkscape_1.3_screenshot.png">
+
 - ### After Effects > [Blender](https://www.blender.org/)
   > Blender is a free and open-source 3D computer graphics software used for creating animated films, visual effects, art, 3D-printed models, motion graphics & more.
 
-  <img width="800px" src="https://www.blender.org/wp-content/uploads/2019/07/blender_render-1280x720.jpg?x12104">
+  <img width="800px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQThkY156OY5jBdeZk6DlOkx1Z6_XBFa11xwUkefoMECMzC0OU3jk5Y_5w&s=10">
 
-- ### Premier Pro > [KdenLive](https://kdenlive.org/)/[Shotcut](https://shotcut.org/)
+- ### Premiere Pro > [Kdenlive](https://kdenlive.org/)/[Shotcut](https://shotcut.org/)
   > Kdenlive is a free and open-source video editing software based on the MLT Framework, KDE and Qt.
 
   <img width="800px" src="https://kdenlive.org/k1_2979239690662228430.png">
@@ -118,7 +114,7 @@ A curated list of free and open-source alternatives to common proprietary softwa
 
   <img width="800px" src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Shotcut_printscreen_cs.png">
 
-- ### Lightroom > [Rawtherapee](https://www.rawtherapee.com/)/[Darktable](https://www.darktable.org/)
+- ### Lightroom > [RawTherapee](https://www.rawtherapee.com/)/[Darktable](https://www.darktable.org/)
   > RawTherapee is application software for processing photographs in raw image formats, as created by many digital cameras.
 
   <img width="800px" src="https://www.rawtherapee.com/rt57_field_sunset.jpg">
@@ -128,8 +124,15 @@ A curated list of free and open-source alternatives to common proprietary softwa
   <img width="800px" src="https://www.darktable.org/images/screenshot_lighttable.jpg">
 
 
+## Instead of Adobe Acrobat Pro
+- ### [Okular](https://okular.kde.org)
+  > Okular is a multiplatform document viewer developed by the KDE community.
+
+  <img width="800px" src="https://okular.kde.org/images/screenies/okular-main.png">
+
+
 ## Instead of Google Suite
-- ### Google Cloud > [Nextcloud](https://nextcloud.com/)
+- ### Google Drive > [Nextcloud](https://nextcloud.com/)
   > Nextcloud is a suite of client-server software for creating and using file hosting services.
 
   <img width="800px" src="https://upload.wikimedia.org/wikipedia/commons/2/23/File-Nextcloud_File_Manager_Screenshot.png">
@@ -152,14 +155,24 @@ A curated list of free and open-source alternatives to common proprietary softwa
   <img width="800px" src="https://static.zulipchat.com/static/images/landing-page/hello/generated/screen-2-1x.jpg">
 
 - ### [Mattermost](https://mattermost.com/)
-  > Mattermost is an open source platform for secure collaboration.
+  > Mattermost is an open source platform for secure collaboration. Note: since v11, the free compiled Team Edition is limited to 250 users; you can compile the AGPLv3 source yourself to avoid that cap.
 
   <img width="800px" src="https://user-images.githubusercontent.com/7205829/136107976-7a894c9e-290a-490d-8501-e5fdbfc3785a.png">
 
+- ### [Stoat (formerly Revolt)](https://stoat.chat/)
+  > Stoat is a free and open-source, self-hostable chat platform with text and voice channels, positioned as a privacy-focused alternative to Discord. It was renamed from Revolt in October 2025.
 
-## Instead of using Evergreen, OneNote, Notion
-- ### [Trillium](https://github.com/zadam/trilium)
-  > Trilium Notes is a hierarchical note taking application with focus on building large personal knowledge bases.
+  <img width="800px" src="https://stoat.chat/_astro/product.BRlszcml.png">
+
+- ### [Element](https://element.io/)
+  > Element is an open-source chat client built on the decentralized Matrix protocol, available on desktop and mobile and self-hostable.
+
+  <img width="800px" src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Element_1.12.7_screenshot.webp">
+
+
+## Instead of Evernote, OneNote, Notion
+- ### [TriliumNext](https://github.com/TriliumNext/Trilium)
+  > Trilium Notes is a hierarchical note taking application with focus on building large personal knowledge bases. The original project is in maintenance mode; development continues as the community-run TriliumNext.
 
   <img width="800px" src="https://raw.githubusercontent.com/wiki/zadam/trilium/images/screenshot.png">
 
@@ -185,11 +198,10 @@ A curated list of free and open-source alternatives to common proprietary softwa
 
   <img width="800px" src="https://res.cloudinary.com/dbulfrlrz/images/f_auto,q_auto/v1707728047/wp-pme/proton-pass-launch_384087d60c/proton-pass-launch_384087d60c.?_i=AA">
   
-- ### [Hashicorp Vault](https://www.vaultproject.io/)
-  > A tool for secrets management, encryption as a service, and privileged access management.
+- ### [OpenBao](https://openbao.org/)
+  > OpenBao is a Linux Foundation (OpenSSF) community fork of HashiCorp Vault, under the MPL 2.0 license, for secrets management, encryption as a service, and privileged access management. It replaces Vault here because Vault moved to the non-open-source Business Source License in 2023.
 
-  <img width="800px" src="https://www.hashicorp.com/_next/image?url=https%3A%2F%2Fwww.datocms-assets.com%2F2885%2F1677792874-products-features-hero-vault.png&w=3840&q=75">
-  
+  <img width="800px" src="https://openbao.org/assets/images/how-openbao-works-7a85d57a37b6bb53666de485aeaf7e09.png">
 
 
 ## Instead of NordVPN, Surfshark
@@ -201,9 +213,9 @@ A curated list of free and open-source alternatives to common proprietary softwa
 - ### [OpenVPN](https://openvpn.net/)
   > OpenVPN is an open-source virtual private network (VPN) system.
 
-  <img width="800px" src="https://openvpn.net/as-docs/image/uuid-c3e5d31e-94e1-0ee1-13a0-2aba07686242.png">
+  <img width="800px" src="https://openvpn.net/_assets/OS_mac_OS_2fc0171fe1.webp">
 
-- ### [Wireguard](https://www.wireguard.com/)
+- ### [WireGuard](https://www.wireguard.com/)
   > WireGuard is a communication protocol and free and open-source software that implements encrypted virtual private networks (VPNs).
 
   <img width="800px" src="https://www.qnap.com/uploads/images/how-to/202109/GUID-EFBBBB66-EE16-48A3-A5AA-ED7602C1ED0D-low.png">
@@ -216,7 +228,7 @@ A curated list of free and open-source alternatives to common proprietary softwa
   <img width="800px" src="https://jellyfin.org/assets/images/10.8-home-4a73a92bf90d1eeffa5081201ca9c7bb.png">
   
 - ### [Kodi](https://kodi.tv/) 
-  > Kodi is an foss home theater/media center software and entertainment hub for digital media. 
+  > Kodi is a free and open-source home theater/media center software and entertainment hub for digital media. 
 
   <img width="800px" src="https://play-lh.googleusercontent.com/uR0IvwJNQoqsResWroeQSCYpw4nemXoiobqa0nhQT49J9KsuPJ4iVsrgDb5LHsm-Lg=w526-h296-rw">
 
@@ -234,24 +246,17 @@ A curated list of free and open-source alternatives to common proprietary softwa
 
   <img width="800px" src="https://upload.wikimedia.org/wikipedia/commons/2/26/VLC_media_player_3.0.16_screenshot.png">
 
-- ### [MPV](https://mpv.io/)
+- ### [mpv](https://mpv.io/)
   > mpv is free and open-source media player software based on MPlayer, mplayer2 and FFmpeg.
 
   <img width="800px" src="https://upload.wikimedia.org/wikipedia/commons/3/31/Mpv_playing_Big_Buck_Bunny.png">
-
-
-## Instead of Adobe Acrobat Pro
-- ### [Okular](https://okular.kde.org)
-  > Okular is a multiplatform document viewer developed by the KDE community.
-
-  <img width="800px" src="https://okular.kde.org/images/screenies/okular-main.png">
 
   
 ## Instead of AutoCAD
 - ### [FreeCAD](https://www.freecad.org/)
   > FreeCAD is an open-source CAD modeler and a BIM software application.
 
-  <img width="800px" src="https://wiki.freecad.org/images/thumb/2/2a/Freecad_default.jpg/1024px-Freecad_default.jpg">
+  <img width="800px" src="https://upload.wikimedia.org/wikipedia/commons/0/02/FreeCAD_26.3_Light_Part_Design_Pozidriv.jpg">
   
 - ### [OpenSCAD](https://openscad.org/)
   > OpenSCAD is a free software application for creating solid 3D computer-aided design (CAD) objects.
@@ -260,7 +265,7 @@ A curated list of free and open-source alternatives to common proprietary softwa
 
 
 ## Instead of CCleaner
-- ### [Bleachbit](https://www.bleachbit.org/download)
+- ### [BleachBit](https://www.bleachbit.org/download)
   > BleachBit is a free and open-source disk space cleaner, privacy manager, and computer system optimizer.
 
   <img width="800px" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidZRgecHF0v9DCGGB7bwawVJYMFl9HZPJFgC2CG-95464R7yRjILMpC24UHr030DFZKyosRHgmO8EHuj6SyvNNAbgrTVsb8PIy5hAabEOgLuJAOeP4tU94yP06670SEWSVFySZN2WonD0/s1600/bleachbit-23.png">
@@ -284,11 +289,12 @@ A curated list of free and open-source alternatives to common proprietary softwa
 
   <img width="800px" src="https://repository-images.githubusercontent.com/48769241/1e3fb75a-13e6-4d77-a658-e70e17fb1c6f">
 
-## Instead of Spotify
-- ### [Spotube](https://spotube.krtirtho.dev/)
-  > Spotube is a free and open-source Spotify client that uses Spotify's data API with audio from YouTube or Piped, without ads, tracking, or a Premium subscription requirement.
 
-  <img width="800px" src="https://repository-images.githubusercontent.com/338719962/f61378ef-aa0f-43d2-b585-1cc121cb7cb9">
+## Instead of Spotify
+- ### [Spotube](https://github.com/team-spotube/spotube)
+  > Spotube is a free and open-source cross-platform music client. After a period of being non-functional due to legal issues with Spotify, it returned in 2026 with a plugin system, so music metadata (e.g. MusicBrainz/ListenBrainz) no longer has to come from Spotify. Docs: [spotube.krtirtho.dev](https://spotube.krtirtho.dev/).
+
+  <img width="800px" src="https://spotube.org/images/spotube-screenshot.webp">
 
 - ### [Navidrome](https://www.navidrome.org/)
   > Navidrome is an open-source, self-hosted music collection server and streamer compatible with Subsonic-API clients. Stream your own music library from anywhere.
@@ -307,19 +313,19 @@ A curated list of free and open-source alternatives to common proprietary softwa
 
   <img width="800px" src="https://upload.wikimedia.org/wikipedia/commons/0/02/Mastodon_homepage_%E2%80%93_28_June_2025.png">
 
-- ### [Misskey / Calckey](https://misskey-hub.net/)
-  > Misskey is a free and open-source decentralized social media platform, part of the Fediverse. It features rich media embeds, reactions, and a highly customizable interface.
+- ### [Misskey / Sharkey](https://misskey-hub.net/)
+  > Misskey is a free and open-source decentralized social media platform, part of the Fediverse. It features rich media embeds, reactions, and a highly customizable interface. Sharkey ([joinsharkey.org](https://joinsharkey.org/)) is a popular Misskey fork; it replaces Calckey/Firefish, which is no longer maintained.
 
   <img width="800px" src="https://upload.wikimedia.org/wikipedia/commons/b/b5/Misskey_light.png">
 
-- ### [Pleroma / Akkoma](https://pleroma.social/)
-  > Pleroma is a free and open-source federated social networking server built on the ActivityPub protocol. It is lightweight, self-hostable, and compatible with Mastodon clients.
+- ### [Akkoma / Pleroma](https://akkoma.dev/)
+  > Akkoma is a free and open-source federated social networking server built on the ActivityPub protocol. It is a lightweight, self-hostable, actively maintained fork of Pleroma (whose own development has largely stalled) and is compatible with Mastodon clients.
 
   <img width="800px" src="https://pleroma.social/images/pleromafe_screenshot_dark.png">
 
 
 ## Instead of GitHub
-- ### [Gitea](https://gitea.io/)
+- ### [Gitea](https://about.gitea.com/)
   > Gitea is a painless, self-hosted, open-source Git service. It is lightweight, fast, and cross-platform, offering issue tracking, pull requests, wikis, and package registries.
 
   <img width="800px" src="https://about.gitea.com/img/home-screenshot.png">
