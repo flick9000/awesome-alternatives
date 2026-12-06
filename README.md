@@ -17,6 +17,7 @@ A curated list of free and open-source alternatives to common proprietary softwa
 - [Instead of Windows Media Player](#instead-of-windows-media-player) <br/>
 - [Instead of AutoCAD](#instead-of-autocad) <br/>
 - [Instead of CCleaner](#instead-of-ccleaner) <br/>
+- [Instead of Caffeine](#instead-of-caffeine) <br/>
 - [Instead of VSCode](#instead-of-vscode) <br/>
 - [Instead of Figma](#instead-of-figma) <br/>
 - [Instead of Spotify](#instead-of-spotify) <br/>
@@ -274,6 +275,12 @@ A curated list of free and open-source alternatives to common proprietary softwa
   > Remove large amounts of unwanted applications quickly.
   
   <img width="800px" src="https://www.bcuninstaller.com/assets/1.png">
+
+
+## Instead of Caffeine
+
+- ### [Lidless](https://github.com/Yang-YTY123/screen-off-keep-awake)
+  > A Windows GUI that truly powers off the laptop panel (backlight off) while keeping the machine awake, so long-running jobs are not interrupted; any key wakes it and the screen is never locked.
 
 
 ## Instead of VSCode
