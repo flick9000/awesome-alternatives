@@ -263,6 +263,11 @@ A curated list of free and open-source alternatives to common proprietary softwa
 
   <img width="800px" src="https://openscad.org/assets/img/screenshot.png">
 
+- ### [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad)
+  > Open-source (AGPL-3.0) browser-native 2D/3D architectural floor plan CAD studio ([truedraftcad.com](https://www.truedraftcad.com)) with client-side AutoCAD `.DXF` import/export (AIA layers), true-to-scale `1/4"=1'` vector Blueprint PDFs, live 3D cutaways, watertight 3D-print `.STL` export, and automatic construction material takeoffs.
+
+  <img width="800px" src="https://raw.githubusercontent.com/truedraftcad/truedraft-cad/main/docs/screenshots/split-2d-3d-2story.png">
+
 
 ## Instead of CCleaner
 - ### [BleachBit](https://www.bleachbit.org/download)
