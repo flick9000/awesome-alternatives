@@ -186,6 +186,11 @@ A curated list of free and open-source alternatives to common proprietary softwa
 
   <img width="800px" src="https://miro.medium.com/v2/resize:fit:1200/1*vW3NUQdWMxqMEbzMGnXS4A.png">
 
+- ### [Knovum](https://github.com/madebyzan/knovum)
+  > Knovum is an MIT licensed desktop app for macOS and Windows that keeps notes, webpages, PDFs and recordings in one library stored on your machine, transcribes and runs OCR on that material locally, and returns answers that point back to the page, paragraph or timestamp they came from.
+
+  <img width="800px" src="https://raw.githubusercontent.com/madebyzan/knovum/main/docs/assets/readme/showcase.png">
+
 
 ## Instead of 1Password, LastPass
 - ### [Bitwarden](https://bitwarden.com/)
