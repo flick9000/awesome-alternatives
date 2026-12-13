@@ -275,6 +275,11 @@ A curated list of free and open-source alternatives to common proprietary softwa
   
   <img width="800px" src="https://www.bcuninstaller.com/assets/1.png">
 
+- ### [TidyByte](https://tidybyte.site/mac)
+  > Free, open-source Mac cleaner and app uninstaller with a built-in system monitor.
+
+  <img width="800px" src="https://raw.githubusercontent.com/YORDINDIA/tidybyte/main/docs/images/mac-overview.png">
+
 
 ## Instead of VSCode
 - ### [VSCodium](https://vscodium.com/)
