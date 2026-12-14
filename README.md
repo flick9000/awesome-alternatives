@@ -23,6 +23,7 @@ A curated list of free and open-source alternatives to common proprietary softwa
 - [Instead of Twitter / X](#instead-of-twitter--x) <br/>
 - [Instead of GitHub](#instead-of-github) <br/>
 - [Instead of Zoom](#instead-of-zoom) <br/>
+- [Instead of InsideTracker](#instead-of-insidetracker) <br/>
 
 ## Instead of Windows, MacOS
 - ### Linux
@@ -356,3 +357,9 @@ A curated list of free and open-source alternatives to common proprietary softwa
   > Element Call is a free, open-source, end-to-end encrypted video calling solution built on the Matrix protocol. No account required for guests; fully self-hostable.
 
   <img width="800px" src="https://i.ytimg.com/vi/M8jU6QzieC0/maxresdefault.jpg">
+
+## Instead of InsideTracker
+- ### [Bloodboy](https://github.com/ashugaev/bloodboy-biomarkers-tracker)
+  > Blood test tracker that stores reports in the browser and charts biomarker trends over time. PDF extraction uses a user-supplied OpenAI key.
+
+  <img width="800px" src="https://raw.githubusercontent.com/ashugaev/bloodboy-biomarkers-tracker/main/docs/screenshots/2.png">
