@@ -23,6 +23,7 @@ A curated list of free and open-source alternatives to common proprietary softwa
 - [Instead of Twitter / X](#instead-of-twitter--x) <br/>
 - [Instead of GitHub](#instead-of-github) <br/>
 - [Instead of Zoom](#instead-of-zoom) <br/>
+- [Instead of Wispr Flow, Superwhisper](#instead-of-wispr-flow-superwhisper) <br/>
 
 ## Instead of Windows, MacOS
 - ### Linux
@@ -356,3 +357,8 @@ A curated list of free and open-source alternatives to common proprietary softwa
   > Element Call is a free, open-source, end-to-end encrypted video calling solution built on the Matrix protocol. No account required for guests; fully self-hostable.
 
   <img width="800px" src="https://i.ytimg.com/vi/M8jU6QzieC0/maxresdefault.jpg">
+
+
+## Instead of Wispr Flow, Superwhisper
+- ### [VoxtMini](https://github.com/hehehai/VoxtMini)
+  > VoxtMini is a free, open-source (Apache-2.0) voice input app for macOS. Press a shortcut in any app and speak; local speech and language models (Qwen3-ASR, Whisper, Apple Speech) transcribe, translate and rewrite on your Mac, and a cloud service is only used if you pick one.
