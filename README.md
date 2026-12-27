@@ -23,6 +23,7 @@ A curated list of free and open-source alternatives to common proprietary softwa
 - [Instead of Twitter / X](#instead-of-twitter--x) <br/>
 - [Instead of GitHub](#instead-of-github) <br/>
 - [Instead of Zoom](#instead-of-zoom) <br/>
+- [Instead of Ground News](#instead-of-ground-news) <br/>
 
 ## Instead of Windows, MacOS
 - ### Linux
@@ -356,3 +357,9 @@ A curated list of free and open-source alternatives to common proprietary softwa
   > Element Call is a free, open-source, end-to-end encrypted video calling solution built on the Matrix protocol. No account required for guests; fully self-hostable.
 
   <img width="800px" src="https://i.ytimg.com/vi/M8jU6QzieC0/maxresdefault.jpg">
+
+## Instead of Ground News
+- ### [NeutralWire](https://neutralwire.org/)
+  > NeutralWire is a free and open-source news reader that puts the same story from left, centre and right outlets on one page, so you can see what each side covers and what it leaves out. No account needed to read, and it has a public JSON feed and a plain HTML export.
+
+  <img width="800px" src="https://raw.githubusercontent.com/rninej/NeutralWire/main/docs/screenshots/home.jpg">
