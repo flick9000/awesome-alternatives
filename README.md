@@ -275,6 +275,11 @@ A curated list of free and open-source alternatives to common proprietary softwa
   
   <img width="800px" src="https://www.bcuninstaller.com/assets/1.png">
 
+- ### [OpenPCManager](https://openpcmanager.com/en/)
+  > Offline-first, GPL-3.0 open-source Windows 10/11 PC manager with 102 curated cleanup rules, handle-verified deletion, Treemap disk analysis, Defender security hub, and a unified recovery center.
+
+  <img width="800px" src="https://raw.githubusercontent.com/web-casa/openPCManager/main/docs/screenshots/hero-classic-light.png">
+
 
 ## Instead of VSCode
 - ### [VSCodium](https://vscodium.com/)
