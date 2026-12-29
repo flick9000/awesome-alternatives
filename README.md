@@ -159,6 +159,9 @@ A curated list of free and open-source alternatives to common proprietary softwa
 
   <img width="800px" src="https://user-images.githubusercontent.com/7205829/136107976-7a894c9e-290a-490d-8501-e5fdbfc3785a.png">
 
+- ### [Alook](https://alook.ai/)
+  > Open-source (Apache-2.0) team and community chat platform with zero per-seat fees where humans and local AI coding agents collaborate in shared channels.
+
 - ### [Stoat (formerly Revolt)](https://stoat.chat/)
   > Stoat is a free and open-source, self-hostable chat platform with text and voice channels, positioned as a privacy-focused alternative to Discord. It was renamed from Revolt in October 2025.
 
