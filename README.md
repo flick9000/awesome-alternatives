@@ -306,6 +306,11 @@ A curated list of free and open-source alternatives to common proprietary softwa
 
   <img width="800px" src="https://www.funkwhale.audio/theme/images/screenshot.png">
 
+- ### [Zenith Player](https://zenithplayer.me/)
+  > Zenith Player is a free and open-source desktop player for YouTube Music on Windows, Linux and macOS. It works without an account, shows synced lyrics, and also plays your own files and music from Navidrome, Jellyfin and Plex servers. Unofficial, not affiliated with Google.
+
+  <img width="800px" src="https://raw.githubusercontent.com/tonieninja/zenith-player/main/assets/screenshots/player.png">
+
 
 ## Instead of Twitter / X
 - ### [Mastodon](https://joinmastodon.org/)
