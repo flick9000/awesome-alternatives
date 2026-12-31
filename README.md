@@ -276,6 +276,11 @@ A curated list of free and open-source alternatives to common proprietary softwa
   <img width="800px" src="https://www.bcuninstaller.com/assets/1.png">
 
 
+- ### [Papack](https://github.com/SSStingg/Papack)
+  > Papack is a free and open-source (GPL-3.0) macOS cleaner and app manager: one-click cleanup, WeChat/QQ cache cleaning, and migrating apps plus their data to an external drive. Localized in 14 languages.
+
+  <img width="800px" src="https://raw.githubusercontent.com/SSStingg/Papack/main/docs/screenshots/cleanup.png">
+
 ## Instead of VSCode
 - ### [VSCodium](https://vscodium.com/)
   > VSCodium is an open-source telemetry-less distribution of Microsoft’s editor VS Code.
